@@ -1,0 +1,21 @@
+openai>=1.30.0
+PyPDF2
+python-dotenv
+
+# Optional, for scanned PDFs:
+pytesseract
+pdf2image
+
+# Pick based on VECTOR_DB:
+psycopg2-binary          # for pgvector
+
+
+fastapi
+uvicorn[standard]
+python-multipart
+psycopg2-binary
+python-dotenv
+google-genai
+pypdf
+pydantic
+gunicorn
